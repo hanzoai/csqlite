@@ -1,3 +1,3 @@
 module hanzo.ai/csqlite
 
-go 1.21
+go 1.27.1
